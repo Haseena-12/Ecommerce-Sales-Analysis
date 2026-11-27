@@ -38,7 +38,7 @@ This project focuses on analyzing e-commerce sales data using Microsoft Power BI
 
 ## Conclusion
 The dashboard helps understand e-commerce sales performance, identify profitable categories, compare regional performance, and analyze monthly profit trends.
-## Dash Board
+
 ## Dashboard Preview
 
 ![E-commerce Analysis Dashboard](E-commerece%20Analysis.png)
